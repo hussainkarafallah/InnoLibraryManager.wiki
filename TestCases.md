@@ -27,5 +27,5 @@ Other users can be found in the database after running tests (note that they pre
 
 In fact you can just add user by yourself and start logging using them.
 
-Please note that, these functions (TC1() , TC2()...) initializes the whole system. So if you want to initialize it to some state and then work with multiple users each one alone, you need to initialize the system only once. After that you need to cross out the initialization instruction (TC) in runapp function and then run the project to continue using it with another users so results remain permanent.
+Please note that, these functions (TC1() , TC2()...) initializes the whole system. So if you want to initialize it to some state and then work with multiple users each one alone, you need to initialize the system only once. After that you need to cross out the initialization instruction (TC) in runapp function and then run the project to continue using it with another users so the database state doesn't reset.
 
