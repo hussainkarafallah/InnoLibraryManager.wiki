@@ -1,6 +1,6 @@
 Testcases are included through the class Testsuite and will all be run by default once executing the program. after that it initialize it to some state and starts.
 
-You can see in main function `runapp();
+You can see in main.cpp file function `runapp();
 
 `runalltest();`   This instruction is responsible for running all tests
 
@@ -14,7 +14,7 @@ You may specify which tests you want to run by simply following the same functio
 
 As for testing the GUI and logging in:
 
-There will always be 1 librarian:
+There will always be 1 admin:
 * `Username: sasha password:123456`
 
 Other users can be found in the database after running tests (note that they present the same users described in testcases pdf so you can try any of them in which ever way you like).
@@ -25,7 +25,12 @@ Other users can be found in the database after running tests (note that they pre
 * `Username: andrey password:velo`
 * `Username: veronika password:rama`
 
-In fact you can just add user by yourself and start logging using them.
+* `Username: eugenia password: rama (librarian with prev1)`
+* `Username: luie password: ramos (librarian with prev2)`
+* `Username: ramon password: valdez (librarian with prev3)`
 
-Please note that, these functions (TC1() , TC2()...) initializes the whole system. So if you want to initialize it to some state and then work with multiple users each one alone, you need to initialize the system only once. After that you need to cross out the initialization instruction (TC) in runapp function and then run the project to continue using it with another users so the database state doesn't reset.
+
+In fact you can just add Users/Librarians by yourself and start logging using them.
+
+Please note that, these functions (TC1() , TC2()...) initializes the whole system. So if you want to initialize it to some state and then try to work with the users and their functionalities, you need to initialize the system only once. After that you need to cross out the initialization instruction (TC) in runapp function and then each time you want to test some function of some user launch the app again and login with the other user.
 
