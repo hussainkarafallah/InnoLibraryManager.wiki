@@ -8,3 +8,4 @@ The relation between your queries in each filter are linked through disjunction.
 
 There is a radioButton (match all subexpressions) when you apply it so the case for "programming#algorithms" would turn to searching for book having both words in its title. Of course the same applies to each of the filters.
 
+A detailed description of testcases is provided in the code in the format of comments. You can check how contracts are validating the testcases and matching the expected output in the pdf.
