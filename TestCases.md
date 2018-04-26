@@ -32,5 +32,5 @@ Other users can be found in the database after running tests (note that they pre
 
 In fact you can just add Users/Librarians by yourself and start logging using them.
 
-Please note that, these functions (TC1() , TC2()...) initializes the whole system. So if you want to initialize it to some state and then try to work with the users and their functionalities, you need to initialize the system only once. After that you need to cross out the initialization instruction (TC) in runapp function and then each time you want to test some function of some user launch the app again and login with the other user.
+Please note that, these functions (TC1() , TC2()...) initializes the whole system. So if you want to initialize it to some state and then try to work with the users and their functionalities, you need to initialize the system only once. After that you need to cross out the initialization instruction (TC) in runapp function (because each time you run the project again it reinitializes itself). I added the log out choice to make testing easier.
 
