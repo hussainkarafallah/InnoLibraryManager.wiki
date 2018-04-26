@@ -1,4 +1,4 @@
-To log out from a certain user, click "Switch mode" in top of window. Then you can log out easily.
+To log out from a certain user, click "Switch mode" in top of window. Then you can log out easily. SO it's more convenient to try all users functions like this.
 
 In testcases 8 and 9 patrons v , p3 aren't able to check out the document because there are only 3 copies. they are added to the waiting queue. So my code checks if the log says that they were added instead that they checked out the document.
 
