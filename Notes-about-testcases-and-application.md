@@ -1,3 +1,5 @@
+To log out from a certain user, click "Switch mode" in top of window. Then you can log out easily.
+
 In testcases 8 and 9 patrons v , p3 aren't able to check out the document because there are only 3 copies. they are added to the waiting queue. So my code checks if the log says that they were added instead that they checked out the document.
 
 For placing outstanding request, you should click on some document from the table and then edit the document and check the outstanding request box. For librarians of previlige1 this box will be disabled when they open the dialog for editing the document (as well adding the document).
